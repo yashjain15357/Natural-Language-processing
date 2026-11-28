@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated app artifacts
+NLP_Project/questions.db
+NLP_Project/questions.index
+NLP_Project/__pycache__/
+NLP_Project/*.db-journal
+NLP_Project/*.sqlite
+NLP_Project/*.sqlite3
